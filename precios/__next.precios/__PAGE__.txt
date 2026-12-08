@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/orienta-revision/_next/static/chunks/3vsggfvyno76a.js"
+3:"/orienta-revision/_next/static/chunks/05n4iyzgi5bil.js"
+4:I[4561,["$2","$3"],""]
+5:I[88287,["$2"],"default"]
+6:I[74895,["$2"],"default"]
+d:I[51858,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[51858,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[51858,["$2"],"$13"]
+15:I[49310,["$2"],"IconMark"]
+:HL["/orienta-revision/_next/static/chunks/3xvv2yr4i90jz.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","p",null,{"className":"text-muted","children":"Los precios no están disponibles en la versión de revisión."}],[["$","script","script-0",{"src":"/orienta-revision/_next/static/chunks/05n4iyzgi5bil.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"precios","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/orienta-revision/_next/static/chunks/3xvv2yr4i90jz.css","precedence":"next"}],["$","script","script-0",{"src":"/orienta-revision/_next/static/chunks/3vsggfvyno76a.js","async":true}]],["$","html",null,{"lang":"es","className":"T19VSG_variable gnSFza_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col","children":[["$","p",null,{"className":"no-imprimir bg-ocre-soft px-4 py-2 text-center text-xs font-medium text-ocre","children":"Versión de revisión interna · no compartir"}],["$","header",null,{"className":"border-b border-line","children":["$","nav",null,{"className":"mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-4 px-4 py-4","children":[["$","$L4",null,{"href":"/","className":"titular text-xl font-semibold","children":"Orienta Opos"}],["$","div",null,{"className":"flex flex-wrap gap-x-6 gap-y-2 text-sm","children":[["$","$L4",null,{"href":"/guias","className":"hover:text-accent","children":"El examen"}],["$","$L4",null,{"href":"/temario","className":"hover:text-accent","children":"Temario"}],["$","$L4",null,{"href":"/supuestos","className":"hover:text-accent","children":"Supuestos prácticos"}],["$","$L4",null,{"href":"/normativa","className":"hover:text-accent","children":"Normativa"}],false,false]}]]}]}],["$","main",null,{"className":"mx-auto w-full max-w-4xl flex-1 px-4 py-10","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"className":"border-t border-line","children":["$","p",null,{"className":"mx-auto max-w-4xl px-4 py-6 text-sm text-muted","children":["Orienta Opos"," · Oposiciones a Orientación Educativa · Comunitat Valenciana"]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Precios · Orienta Opos"}],["$","meta","1",{"name":"description","content":"Preparación de oposiciones a Orientación Educativa: supuestos prácticos con corrección automática y normativa actualizada."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/orienta-revision/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L15","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"gQwVTeoIs42uIUzpiERT-"}
+f:null
+8:300
+18:true
+8:C
+17:0
+a:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
